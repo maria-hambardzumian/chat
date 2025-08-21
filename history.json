@@ -1,0 +1,28 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello?"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi there! How can I help you today?"
+    },
+    {
+      "role": "user",
+      "content": "Fine what about u?"
+    },
+    {
+      "role": "assistant",
+      "content": "I’m doing well, thanks! How can I help you today?"
+    },
+    {
+      "role": "user",
+      "content": "Good!!"
+    },
+    {
+      "role": "assistant",
+      "content": "Glad to hear it! What would you like to do next—chat, get an answer to a question, plan something, or work on a message or idea?"
+    }
+  ]
+}
